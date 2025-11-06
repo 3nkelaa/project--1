@@ -1,0 +1,72 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+.navbar{
+    display: flex;
+    justify-content: space-around;
+    background-color: #ecaf458c;
+    padding: 24px 0px;
+}
+.buutoni button{
+    padding: 12px 23px;
+    border-radius: 5px;
+background-color: #ecaf458c;
+border: none;
+
+}
+.elementet a{
+    padding: 15px;
+    font-size: 23px;
+    font-family: serif;
+    text-decoration: none;
+    color: rgba(111, 85, 28, 0.326);
+}
+.elementet a:hover{
+    color: bisque;
+}
+.buutoni button:hover{
+    background-color: rgba(52, 31, 3, 0.451);
+}
+body{
+    background-color: blanchedalmond;
+}
+.box img{
+    width: 500px;
+}
+.box{
+    display: flex;
+    justify-content: space-around;
+    padding: 200px;
+}
+.right{
+    padding: 0px 60px;
+}
+.title p{
+    font-size: 22px;
+    font-family: Verdana, Geneva, Tahoma, sans-serif;
+}
+.but button{
+padding: 12px 18px;
+background-color: rgb(242, 202, 154);
+border: none;
+border-radius: 30px;
+}
+.but button:hover{
+    color: white;
+}
+.mansion h1{
+    text-align: center;
+    font-family: cursive;
+}
+.mansion1 img{
+    width: 375px;
+    display: flex;
+    padding: 35px; ;
+   
+}
+.mansion1{
+    display: flex;
+
+}
